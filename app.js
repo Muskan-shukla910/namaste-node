@@ -10,6 +10,11 @@
 const {calculateSum,Multiply,Cube,name}=require("./calcualte");
 // EJS export
 // import { name,calculateSum } from "./sum.js";
+
+// how to acess data.json
+const data=require("./data.json");
+console.log(data);
+
 var a="Muskan";
 console.log(a);
 console.log(name);
